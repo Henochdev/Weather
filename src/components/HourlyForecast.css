@@ -1,0 +1,78 @@
+.hourly-forecast {
+  padding: 20px;
+  background: var(--bg-tertiary);
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.hourly-forecast h3 {
+  margin: 0 0 15px 0;
+  color: var(--accent);
+  font-size: 18px;
+}
+
+.hourly-scroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.hourly-item {
+  flex-shrink: 0;
+  width: 100px;
+  padding: 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: center;
+  color: var(--text-primary);
+}
+
+.hourly-time {
+  font-weight: bold;
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.hourly-temp {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.hourly-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.hourly-wind {
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.hourly-rain {
+  font-size: 12px;
+  color: #87ceeb;
+}
+
+.hourly-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.hourly-scroll::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+.hourly-scroll::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 3px;
+}
+
+.hourly-item.card-enter {
+  animation: slideInUp 0.4s ease-out backwards;
+}

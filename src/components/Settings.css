@@ -1,0 +1,55 @@
+.settings {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  background: var(--bg-tertiary);
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+}
+
+.settings-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.settings-group label {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.settings-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.settings-btn {
+  padding: 6px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+
+.settings-btn:hover {
+  background: var(--accent-hover);
+  color: var(--accent-text);
+}
+
+.settings-btn.active {
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .settings {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,51 @@
+.skeleton {
+  background: linear-gradient(90deg, #3a3430 25%, #4a4440 50%, #3a3430 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-title {
+  height: 24px;
+  margin-bottom: 16px;
+  width: 40%;
+}
+
+.skeleton-large {
+  height: 48px;
+  margin-bottom: 12px;
+  width: 60%;
+}
+
+.skeleton-medium {
+  height: 20px;
+  margin-bottom: 12px;
+  width: 50%;
+}
+
+.skeleton-small {
+  height: 16px;
+  margin-bottom: 8px;
+  width: 80%;
+}
+
+.detail-card .skeleton {
+  margin-bottom: 10px;
+}
+
+.forecast-card .skeleton {
+  margin-bottom: 8px;
+}
+
+.hourly-item .skeleton {
+  margin-bottom: 6px;
+}

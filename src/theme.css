@@ -1,0 +1,167 @@
+:root[data-theme="dark"] {
+  --bg-primary: #1a1614;
+  --bg-secondary: #2a2420;
+  --bg-tertiary: #3a3430;
+  --text-primary: #f5f1ed;
+  --text-secondary: #a89080;
+  --accent: #d4a574;
+  --accent-hover: #e8c4a0;
+  --accent-text: #2a2420;
+  --border: #d4a574;
+  --shadow: rgba(212, 165, 116, 0.2);
+}
+
+:root[data-theme="light"] {
+  --bg-primary: #f5f1ed;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #faf8f6;
+  --text-primary: #2a2420;
+  --text-secondary: #6b5d52;
+  --accent: #c4915a;
+  --accent-hover: #d4a574;
+  --accent-text: #ffffff;
+  --border: #c4915a;
+  --shadow: rgba(42, 36, 32, 0.1);
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.3s, color 0.3s;
+}
+
+.app {
+  background: var(--bg-primary);
+}
+
+.header {
+  background: var(--bg-secondary);
+  border-bottom-color: var(--border);
+}
+
+.header h1 {
+  color: var(--accent);
+}
+
+.search-input,
+.compare-input {
+  background: var(--bg-tertiary);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+.search-input::placeholder,
+.compare-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.geo-btn,
+.pagination-btn,
+.settings-btn.active,
+.error-retry {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.geo-btn:hover,
+.pagination-btn:hover:not(:disabled),
+.settings-btn:hover,
+.error-retry:hover {
+  background: var(--accent-hover);
+}
+
+.suggestions,
+.compare-suggestions {
+  background: var(--bg-tertiary);
+  border-color: var(--border);
+}
+
+.suggestions li,
+.compare-suggestions li {
+  color: var(--text-primary);
+}
+
+.suggestions li:hover,
+.compare-suggestions li:hover {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.current-weather,
+.forecast,
+.hourly-forecast,
+.compare-weather,
+.settings,
+.error-message {
+  background: var(--bg-tertiary);
+  border-color: var(--border);
+}
+
+.forecast-card,
+.hourly-item,
+.detail-card,
+.compare-card {
+  background: var(--bg-secondary);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+.forecast-card:hover,
+.hourly-item:hover,
+.detail-card:hover,
+.compare-card:hover {
+  box-shadow: 0 5px 15px var(--shadow);
+}
+
+.date,
+.hourly-time,
+.detail-label,
+.detail-value,
+.compare-temp,
+.temperature,
+.max,
+.page-info,
+.settings-group label {
+  color: var(--accent);
+}
+
+.description,
+.hourly-desc,
+.compare-desc,
+.min,
+.precipitation,
+.hourly-rain,
+.compare-details,
+.error-text {
+  color: var(--text-primary);
+}
+
+.tab {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.tab.active {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.settings-btn {
+  background: var(--bg-secondary);
+  border-color: var(--border);
+  color: var(--text-primary);
+}
+
+.remove-btn {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.remove-btn:hover {
+  background: var(--accent-hover);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-tertiary) 25%, var(--bg-secondary) 50%, var(--bg-tertiary) 75%);
+}

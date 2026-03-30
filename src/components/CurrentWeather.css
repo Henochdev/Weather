@@ -1,0 +1,44 @@
+.current-weather {
+  background: var(--bg-tertiary);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 2px solid var(--border);
+}
+
+.current-weather h2 {
+  margin: 0 0 20px 0;
+  color: var(--accent);
+  font-size: 24px;
+}
+
+.weather-main {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.temperature {
+  font-size: 72px;
+  font-weight: bold;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 24px;
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .current-weather {
+    padding: 20px;
+  }
+  
+  .temperature {
+    font-size: 56px;
+  }
+  
+  .description {
+    font-size: 18px;
+  }
+}

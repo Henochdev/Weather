@@ -1,0 +1,142 @@
+.compare-weather {
+  background: #3a3430;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #d4a574;
+}
+
+.compare-search {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.compare-input {
+  width: 100%;
+  padding: 12px 15px;
+  background: #2a2420;
+  border: 1px solid #d4a574;
+  border-radius: 5px;
+  color: #f5f1ed;
+  font-size: 16px;
+}
+
+.compare-input::placeholder {
+  color: #a89080;
+}
+
+.compare-input:focus {
+  outline: none;
+  border-color: #e8c4a0;
+  box-shadow: 0 0 5px rgba(212, 165, 116, 0.3);
+}
+
+.compare-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #2a2420;
+  border: 1px solid #d4a574;
+  border-top: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.compare-suggestions li {
+  padding: 10px 15px;
+  color: #f5f1ed;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.compare-suggestions li:hover {
+  background: #d4a574;
+  color: #2a2420;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.compare-card {
+  background: #2a2420;
+  border: 1px solid #d4a574;
+  border-radius: 8px;
+  padding: 15px;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.compare-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(212, 165, 116, 0.2);
+}
+
+.remove-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #d4a574;
+  border: none;
+  color: #2a2420;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background: #e8c4a0;
+}
+
+.compare-card h3 {
+  margin: 0 0 10px 0;
+  color: #d4a574;
+  font-size: 18px;
+}
+
+.compare-temp {
+  font-size: 32px;
+  font-weight: bold;
+  color: #d4a574;
+  margin-bottom: 5px;
+}
+
+.compare-desc {
+  color: #f5f1ed;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.compare-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: #a89080;
+}
+
+.compare-empty {
+  text-align: center;
+  color: #a89080;
+  padding: 40px 20px;
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.compare-card.card-enter {
+  animation: slideInUp 0.4s ease-out backwards;
+}

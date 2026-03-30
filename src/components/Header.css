@@ -1,0 +1,137 @@
+.header {
+  background: var(--bg-secondary);
+  padding: 20px;
+}
+
+.header h1 {
+  margin: 0 0 15px 0;
+  color: var(--accent);
+  font-size: 28px;
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  gap: 10px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 15px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--text-primary);
+  font-size: 16px;
+}
+
+.search-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent-hover);
+  box-shadow: 0 0 5px var(--shadow);
+}
+
+.geo-btn {
+  padding: 10px 15px;
+  background: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+.geo-btn:hover {
+  background: var(--accent-hover);
+}
+
+.loader {
+  padding: 10px 15px;
+  color: var(--accent);
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-top: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+.section-title {
+  padding: 10px 15px;
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 12px;
+  text-transform: uppercase;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.suggestion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  color: var(--text-primary);
+  transition: background 0.2s;
+}
+
+.suggestion-item span {
+  flex: 1;
+  cursor: pointer;
+}
+
+.suggestion-item:hover {
+  background: var(--bg-secondary);
+}
+
+.suggestion-item:hover span {
+  color: var(--accent);
+}
+
+.favorite-btn {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0 5px;
+  transition: color 0.2s;
+}
+
+.favorite-btn:hover {
+  color: var(--accent-hover);
+}
+
+.favorite-btn.active {
+  color: #ffd700;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px;
+  }
+  
+  .header h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  
+  .search-input {
+    font-size: 14px;
+  }
+}

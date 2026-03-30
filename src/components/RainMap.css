@@ -1,0 +1,17 @@
+.rain-map {
+  width: 100%;
+  height: 500px;
+  border-radius: 10px;
+  border: 2px solid #d4a574;
+  overflow: hidden;
+}
+
+.rain-map :global(.leaflet-control-attribution) {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .rain-map {
+    height: 300px;
+  }
+}
